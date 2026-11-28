@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*.docx
+# службові файли (генерація звітів, налаштування редактора) — лише локально
+_common/
+.vscode/
+**/build_report.py
+**/make_notebook.py
+**/results.json
+# у репозиторії — лише код і дані
+README.md
+**/README.md
+**/Report/
+**/figures/
+*.code-workspace
