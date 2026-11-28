@@ -1,0 +1,63 @@
+{
+  "framework": "PyTorch",
+  "architecture": {
+    "n_features": 12,
+    "hidden": [
+      32,
+      16
+    ],
+    "n_classes": 3,
+    "activation": "ReLU",
+    "output": "logits"
+  },
+  "n_params": 995,
+  "feature_order": [
+    "ax_mean",
+    "ax_std",
+    "ax_rms",
+    "ay_mean",
+    "ay_std",
+    "ay_rms",
+    "az_mean",
+    "az_std",
+    "az_rms",
+    "a_mean",
+    "a_std",
+    "a_rms"
+  ],
+  "classes": [
+    "stand",
+    "walk",
+    "run"
+  ],
+  "class_to_index": {
+    "stand": 0,
+    "walk": 1,
+    "run": 2
+  },
+  "scaler": "StandardScaler, навчений лише на X_train (artifacts/scaler.joblib)",
+  "training": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 32,
+    "max_epochs": 50,
+    "early_stopping": "val_loss, patience=5, restore best",
+    "epochs_run": 50,
+    "best_epoch": 50,
+    "loss": "CrossEntropyLoss(logits)",
+    "seed": 42
+  },
+  "window": {
+    "window_s": 3.0,
+    "step_s": 1.5,
+    "features": "mean, std (ddof=0), RMS для ax, ay, az, |a|"
+  },
+  "split_file": "Lab_3/Code/data/split.csv",
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1"
+  }
+}
