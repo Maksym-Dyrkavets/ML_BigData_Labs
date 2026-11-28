@@ -1,0 +1,2506 @@
+{
+ "windows": [
+  {
+   "window_id": "P01_mixed_01_w000",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 0.0,
+   "t_end": 2.977,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.1642,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.5281,
+     "scores": {
+      "run": 7.224481150651792e-05,
+      "stand": 0.9623841199068385,
+      "walk": 0.03754363528165504
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.4084,
+     "scores": {
+      "stand": 0.9984999895095825,
+      "walk": 0.0014836720656603575,
+      "run": 1.6288810002151877e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w001",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 1.509,
+   "t_end": 4.485,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.085,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3778,
+     "scores": {
+      "run": 6.713736710466339e-05,
+      "stand": 0.9646352719943256,
+      "walk": 0.03529759063856979
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3099,
+     "scores": {
+      "stand": 0.9987208247184753,
+      "walk": 0.0012644382659345865,
+      "run": 1.471445011702599e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w002",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 3.017,
+   "t_end": 5.994,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0797,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.357,
+     "scores": {
+      "run": 6.905351144606066e-05,
+      "stand": 0.9637319693989828,
+      "walk": 0.0361989770895713
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2993,
+     "scores": {
+      "stand": 0.998654842376709,
+      "walk": 0.0013300528516992927,
+      "run": 1.5166438970481977e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w003",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 4.526,
+   "t_end": 7.503,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0793,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3571,
+     "scores": {
+      "run": 7.155002285416831e-05,
+      "stand": 0.9626618545413611,
+      "walk": 0.03726659543578478
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2965,
+     "scores": {
+      "stand": 0.9985533356666565,
+      "walk": 0.001430697739124298,
+      "run": 1.5900453945505433e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w004",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 6.034,
+   "t_end": 9.011,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.079,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3937,
+     "scores": {
+      "run": 7.269507036607231e-05,
+      "stand": 0.9619710791421888,
+      "walk": 0.03795622578744526
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2927,
+     "scores": {
+      "stand": 0.9984727501869202,
+      "walk": 0.0015109290834516287,
+      "run": 1.6288895494653843e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w005",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 7.543,
+   "t_end": 10.52,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0789,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3432,
+     "scores": {
+      "run": 7.311764161165082e-05,
+      "stand": 0.9618931179966067,
+      "walk": 0.038033764361781554
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3077,
+     "scores": {
+      "stand": 0.9984886646270752,
+      "walk": 0.00149505992885679,
+      "run": 1.630248880246654e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w006",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 9.051,
+   "t_end": 12.028,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0787,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3475,
+     "scores": {
+      "run": 7.294582707972732e-05,
+      "stand": 0.9621330207258932,
+      "walk": 0.03779403344702704
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2943,
+     "scores": {
+      "stand": 0.9985381364822388,
+      "walk": 0.001445744768716395,
+      "run": 1.6088177289930172e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w007",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 10.56,
+   "t_end": 13.537,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0816,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3398,
+     "scores": {
+      "run": 7.181625118792116e-05,
+      "stand": 0.9626311629687088,
+      "walk": 0.037297020780103315
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2926,
+     "scores": {
+      "stand": 0.9985900521278381,
+      "walk": 0.001394213642925024,
+      "run": 1.5738898582640104e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w008",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 12.068,
+   "t_end": 15.045,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0781,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3416,
+     "scores": {
+      "run": 7.157404248419741e-05,
+      "stand": 0.9630226184205382,
+      "walk": 0.03690580753697762
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2933,
+     "scores": {
+      "stand": 0.9986440539360046,
+      "walk": 0.001340390183031559,
+      "run": 1.554311893414706e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w009",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 13.577,
+   "t_end": 16.554,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0782,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3386,
+     "scores": {
+      "run": 7.081470191247391e-05,
+      "stand": 0.9630614620904562,
+      "walk": 0.036867723207631375
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2944,
+     "scores": {
+      "stand": 0.9986355900764465,
+      "walk": 0.0013490261044353247,
+      "run": 1.537144635221921e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w010",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 15.086,
+   "t_end": 18.062,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0778,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.338,
+     "scores": {
+      "run": 7.212061419291516e-05,
+      "stand": 0.9623369089908728,
+      "walk": 0.037590970394934295
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2925,
+     "scores": {
+      "stand": 0.9985585808753967,
+      "walk": 0.0014256174908950925,
+      "run": 1.580114803800825e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w011",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 16.594,
+   "t_end": 19.571,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0816,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3416,
+     "scores": {
+      "run": 0.002741609957341373,
+      "stand": 0.712538532784602,
+      "walk": 0.28471985725805665
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.292,
+     "scores": {
+      "stand": 0.8894457221031189,
+      "walk": 0.10951418429613113,
+      "run": 0.001040207571350038
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w012",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 18.103,
+   "t_end": 21.08,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.1175,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3453,
+     "scores": {
+      "run": 0.1016958162779491,
+      "stand": 0.038519118881625014,
+      "walk": 0.8597850648404258
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3069,
+     "scores": {
+      "stand": 0.00792785920202732,
+      "walk": 0.9764193296432495,
+      "run": 0.015652749687433243
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w013",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 19.611,
+   "t_end": 22.588,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.1005,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3404,
+     "scores": {
+      "run": 0.08677940248905328,
+      "stand": 0.002256450082756722,
+      "walk": 0.91096414742819
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2954,
+     "scores": {
+      "stand": 0.000397519237594679,
+      "walk": 0.9951629638671875,
+      "run": 0.004439473617821932
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w014",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 21.12,
+   "t_end": 24.097,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.1027,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3367,
+     "scores": {
+      "run": 0.02680130226061499,
+      "stand": 0.002045649623296288,
+      "walk": 0.9711530481160888
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2955,
+     "scores": {
+      "stand": 1.1839475519082043e-05,
+      "walk": 0.9999428987503052,
+      "run": 4.5355358452070504e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w015",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 22.628,
+   "t_end": 25.605,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0958,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.338,
+     "scores": {
+      "run": 0.036450970725424456,
+      "stand": 0.0013698916536851937,
+      "walk": 0.9621791376208902
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2945,
+     "scores": {
+      "stand": 9.723845323605929e-06,
+      "walk": 0.9999297857284546,
+      "run": 6.044554538675584e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w016",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 24.137,
+   "t_end": 27.114,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0798,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3388,
+     "scores": {
+      "run": 0.03758479004209802,
+      "stand": 0.0023489436652377343,
+      "walk": 0.9600662662926642
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2922,
+     "scores": {
+      "stand": 2.4699549612705596e-05,
+      "walk": 0.9998693466186523,
+      "run": 0.00010595749336061999
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w017",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 25.646,
+   "t_end": 28.622,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.078,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3382,
+     "scores": {
+      "run": 0.06042008777704155,
+      "stand": 0.010394514552293415,
+      "walk": 0.929185397670665
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2972,
+     "scores": {
+      "stand": 0.0004684343875851482,
+      "walk": 0.9982499480247498,
+      "run": 0.0012816834496334195
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w018",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 27.154,
+   "t_end": 30.131,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0771,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3436,
+     "scores": {
+      "run": 0.07819583449604922,
+      "stand": 0.002588780228894133,
+      "walk": 0.9192153852750566
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3136,
+     "scores": {
+      "stand": 0.0003453930839896202,
+      "walk": 0.996675968170166,
+      "run": 0.002978620585054159
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w019",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 28.663,
+   "t_end": 31.64,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0774,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3381,
+     "scores": {
+      "run": 0.025006474066089624,
+      "stand": 0.0013421159306445686,
+      "walk": 0.9736514100032658
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.4193,
+     "scores": {
+      "stand": 7.013779850240098e-06,
+      "walk": 0.9999618530273438,
+      "run": 3.114179344265722e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w020",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 30.171,
+   "t_end": 33.148,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0774,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3379,
+     "scores": {
+      "run": 0.02642640283004365,
+      "stand": 0.00987130140520434,
+      "walk": 0.9637022957647521
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3233,
+     "scores": {
+      "stand": 5.458552186610177e-05,
+      "walk": 0.9998099207878113,
+      "run": 0.00013556807243730873
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w021",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 31.68,
+   "t_end": 34.657,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0773,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3443,
+     "scores": {
+      "run": 0.05624098028199346,
+      "stand": 0.011403148885157317,
+      "walk": 0.9323558708328491
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3181,
+     "scores": {
+      "stand": 0.0005529695772565901,
+      "walk": 0.9980913996696472,
+      "run": 0.0013555522309616208
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w022",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 33.188,
+   "t_end": 36.165,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0767,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3958,
+     "scores": {
+      "run": 0.0255030838617515,
+      "stand": 0.006327575120575448,
+      "walk": 0.9681693410176732
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2976,
+     "scores": {
+      "stand": 4.2237599700456485e-05,
+      "walk": 0.9998313188552856,
+      "run": 0.00012646333198063076
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w023",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 34.697,
+   "t_end": 37.674,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0847,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.4494,
+     "scores": {
+      "run": 0.023361551100523476,
+      "stand": 0.014432105327190766,
+      "walk": 0.9622063435722858
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3573,
+     "scores": {
+      "stand": 8.509252802468836e-05,
+      "walk": 0.9997249245643616,
+      "run": 0.00018990883836522698
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w024",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 36.206,
+   "t_end": 39.183,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0777,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3843,
+     "scores": {
+      "run": 0.053359496699257845,
+      "stand": 0.004980547730847216,
+      "walk": 0.9416599555698949
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.5519,
+     "scores": {
+      "stand": 0.00010483869846211746,
+      "walk": 0.999538779258728,
+      "run": 0.0003564099024515599
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w025",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 37.714,
+   "t_end": 40.691,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0779,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3638,
+     "scores": {
+      "run": 0.5710207444564592,
+      "stand": 1.1471173107611522e-05,
+      "walk": 0.4289677843704333
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.4994,
+     "scores": {
+      "stand": 9.342424891656265e-05,
+      "walk": 0.3634582757949829,
+      "run": 0.636448323726654
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w026",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 39.223,
+   "t_end": 42.2,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.077,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3489,
+     "scores": {
+      "run": 0.8000889502704943,
+      "stand": 3.338460938638021e-07,
+      "walk": 0.19991071588341183
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3098,
+     "scores": {
+      "stand": 5.221404080657521e-06,
+      "walk": 0.11146456748247147,
+      "run": 0.8885301947593689
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w027",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 40.731,
+   "t_end": 43.708,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0766,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.34,
+     "scores": {
+      "run": 0.7162619861801379,
+      "stand": 9.118124674461471e-07,
+      "walk": 0.2837371020073946
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3097,
+     "scores": {
+      "stand": 9.106410288950428e-06,
+      "walk": 0.3505803346633911,
+      "run": 0.649410605430603
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w028",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 42.24,
+   "t_end": 45.217,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0773,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.34,
+     "scores": {
+      "run": 0.8105802056124155,
+      "stand": 2.5236482544048345e-06,
+      "walk": 0.18941727073933012
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2969,
+     "scores": {
+      "stand": 2.438338560750708e-05,
+      "walk": 0.061190165579319,
+      "run": 0.9387853741645813
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w029",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 43.749,
+   "t_end": 46.726,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0768,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3508,
+     "scores": {
+      "run": 0.816203224347747,
+      "stand": 2.5152886447075914e-07,
+      "walk": 0.18379652412338865
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2923,
+     "scores": {
+      "stand": 4.258329227013746e-06,
+      "walk": 0.09921329468488693,
+      "run": 0.9007824659347534
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w030",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 45.257,
+   "t_end": 48.234,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0772,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3394,
+     "scores": {
+      "run": 0.6812191955361612,
+      "stand": 4.879146557989271e-07,
+      "walk": 0.3187803165491831
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2916,
+     "scores": {
+      "stand": 6.651620878983522e-06,
+      "walk": 0.3898945450782776,
+      "run": 0.6100987792015076
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w031",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 46.766,
+   "t_end": 49.743,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0773,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3441,
+     "scores": {
+      "run": 0.7017756834815725,
+      "stand": 1.1969217402022552e-05,
+      "walk": 0.2982123473010254
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.302,
+     "scores": {
+      "stand": 9.657637565396726e-05,
+      "walk": 0.10964582860469818,
+      "run": 0.8902575969696045
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w032",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 48.274,
+   "t_end": 51.251,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.077,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.339,
+     "scores": {
+      "run": 0.7761047988258892,
+      "stand": 2.647064456251152e-06,
+      "walk": 0.22389255410965456
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2949,
+     "scores": {
+      "stand": 2.862895962607581e-05,
+      "walk": 0.06045061722397804,
+      "run": 0.9395207762718201
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w033",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 49.783,
+   "t_end": 52.76,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0859,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3408,
+     "scores": {
+      "run": 0.8250492140588737,
+      "stand": 6.243412868982824e-07,
+      "walk": 0.17495016159983948
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3027,
+     "scores": {
+      "stand": 9.089909326576162e-06,
+      "walk": 0.03837423771619797,
+      "run": 0.9616166353225708
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w034",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 51.292,
+   "t_end": 54.269,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0864,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3393,
+     "scores": {
+      "run": 0.8074319146788438,
+      "stand": 8.812651849846959e-07,
+      "walk": 0.1925672040559713
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2998,
+     "scores": {
+      "stand": 1.4121496860752814e-05,
+      "walk": 0.05114758387207985,
+      "run": 0.9488382935523987
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w035",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 52.8,
+   "t_end": 55.777,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0774,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3481,
+     "scores": {
+      "run": 0.7567684039220731,
+      "stand": 1.677597528056519e-06,
+      "walk": 0.24322991848039877
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2961,
+     "scores": {
+      "stand": 3.123357964796014e-05,
+      "walk": 0.11645376682281494,
+      "run": 0.8835150003433228
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w036",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 54.309,
+   "t_end": 57.286,
+   "true_label": "run",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0773,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3395,
+     "scores": {
+      "run": 0.8129447469158083,
+      "stand": 3.0766250545447883e-07,
+      "walk": 0.18705494542168621
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2923,
+     "scores": {
+      "stand": 7.92432820162503e-06,
+      "walk": 0.11028355360031128,
+      "run": 0.8897085189819336
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w037",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 55.818,
+   "t_end": 58.795,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "run",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0785,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "run",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3422,
+     "scores": {
+      "run": 0.6541058004194886,
+      "stand": 2.1166595165278088e-06,
+      "walk": 0.3458920829209949
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "run",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2909,
+     "scores": {
+      "stand": 2.4063865566859022e-05,
+      "walk": 0.3871058523654938,
+      "run": 0.6128700971603394
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w038",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 57.326,
+   "t_end": 60.303,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0776,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3777,
+     "scores": {
+      "run": 0.16666655457525661,
+      "stand": 0.002254745615448658,
+      "walk": 0.8310786998092946
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3083,
+     "scores": {
+      "stand": 0.0008071199990808964,
+      "walk": 0.9725384712219238,
+      "run": 0.02665441483259201
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w039",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 58.835,
+   "t_end": 61.812,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0774,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.4958,
+     "scores": {
+      "run": 0.018634724140467136,
+      "stand": 0.09543799781455481,
+      "walk": 0.885927278044978
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3437,
+     "scores": {
+      "stand": 0.006339542102068663,
+      "walk": 0.9922648668289185,
+      "run": 0.0013956398470327258
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w040",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 60.343,
+   "t_end": 63.32,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0764,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3643,
+     "scores": {
+      "run": 0.01671054752997154,
+      "stand": 0.04420183335446408,
+      "walk": 0.9390876191155643
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3439,
+     "scores": {
+      "stand": 0.0005170312360860407,
+      "walk": 0.9991605281829834,
+      "run": 0.00032247204217128456
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w041",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 61.852,
+   "t_end": 64.829,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0767,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3559,
+     "scores": {
+      "run": 0.023189152825694653,
+      "stand": 0.022416986738904833,
+      "walk": 0.9543938604354005
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.308,
+     "scores": {
+      "stand": 0.00014676697901450098,
+      "walk": 0.99960857629776,
+      "run": 0.00024459633277729154
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w042",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 63.361,
+   "t_end": 66.338,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0774,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3539,
+     "scores": {
+      "run": 0.0241938083838934,
+      "stand": 0.01840110018125719,
+      "walk": 0.9574050914348494
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3527,
+     "scores": {
+      "stand": 0.00011487815208965912,
+      "walk": 0.9996591806411743,
+      "run": 0.00022597919451072812
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w043",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 64.869,
+   "t_end": 67.846,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0806,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3512,
+     "scores": {
+      "run": 0.02236133350718281,
+      "stand": 0.03608855785465807,
+      "walk": 0.9415501086381591
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.4939,
+     "scores": {
+      "stand": 0.0004167396982666105,
+      "walk": 0.9991742968559265,
+      "run": 0.00040889266529120505
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w044",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 66.378,
+   "t_end": 69.355,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0775,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3982,
+     "scores": {
+      "run": 0.02125740020972326,
+      "stand": 0.02790103983437882,
+      "walk": 0.950841559955898
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.7257,
+     "scores": {
+      "stand": 0.00022810144582763314,
+      "walk": 0.9994776844978333,
+      "run": 0.00029434525640681386
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w045",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 67.887,
+   "t_end": 70.864,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0768,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.4352,
+     "scores": {
+      "run": 0.023063738384603474,
+      "stand": 0.022396940805405455,
+      "walk": 0.9545393208099909
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.4609,
+     "scores": {
+      "stand": 0.0001597060327185318,
+      "walk": 0.9995645880699158,
+      "run": 0.0002757612965069711
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w046",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 69.395,
+   "t_end": 72.372,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.077,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3558,
+     "scores": {
+      "run": 0.030585190297110328,
+      "stand": 0.05682962458847159,
+      "walk": 0.9125851851144182
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2944,
+     "scores": {
+      "stand": 0.0029390628915280104,
+      "walk": 0.9951098561286926,
+      "run": 0.0019510004203766584
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w047",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 70.904,
+   "t_end": 73.881,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.1245,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3401,
+     "scores": {
+      "run": 0.02521478152721542,
+      "stand": 0.012209678625344035,
+      "walk": 0.9625755398474406
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2924,
+     "scores": {
+      "stand": 0.00011246864596614614,
+      "walk": 0.99959796667099,
+      "run": 0.0002895523502957076
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w048",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 72.412,
+   "t_end": 75.389,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0858,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3398,
+     "scores": {
+      "run": 0.012313333100420959,
+      "stand": 0.009132798768573492,
+      "walk": 0.9785538681310055
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3627,
+     "scores": {
+      "stand": 1.3689632396562956e-05,
+      "walk": 0.9999493360519409,
+      "run": 3.690864468808286e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w049",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 73.921,
+   "t_end": 76.898,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0813,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3381,
+     "scores": {
+      "run": 0.008382273377033124,
+      "stand": 0.026236999921983462,
+      "walk": 0.9653807267009833
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2949,
+     "scores": {
+      "stand": 3.7201196391833946e-05,
+      "walk": 0.9999346733093262,
+      "run": 2.818159555317834e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w050",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 75.43,
+   "t_end": 78.407,
+   "true_label": "walk",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0794,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3388,
+     "scores": {
+      "run": 0.011885412998597888,
+      "stand": 0.04604581896898146,
+      "walk": 0.9420687680324207
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.296,
+     "scores": {
+      "stand": 0.0002808846766129136,
+      "walk": 0.9995883107185364,
+      "run": 0.00013085841783322394
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w051",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 76.938,
+   "t_end": 79.915,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.098,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "walk",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3484,
+     "scores": {
+      "run": 0.00743894307096621,
+      "stand": 0.2926861969394913,
+      "walk": 0.6998748599895425
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "walk",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2898,
+     "scores": {
+      "stand": 0.06935141235589981,
+      "walk": 0.9291409850120544,
+      "run": 0.0015076088020578027
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w052",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 78.447,
+   "t_end": 81.424,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walk",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0784,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3452,
+     "scores": {
+      "run": 0.000580320742721486,
+      "stand": 0.8380709096460663,
+      "walk": 0.16134876961121208
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2893,
+     "scores": {
+      "stand": 0.9372238516807556,
+      "walk": 0.06251557916402817,
+      "run": 0.000260503584286198
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w053",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 79.956,
+   "t_end": 82.933,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0776,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3479,
+     "scores": {
+      "run": 7.61802939859283e-05,
+      "stand": 0.9660148714084276,
+      "walk": 0.0339089482975867
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2962,
+     "scores": {
+      "stand": 0.9986515641212463,
+      "walk": 0.0013300725258886814,
+      "run": 1.8287146303919144e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w054",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 81.464,
+   "t_end": 84.441,
+   "true_label": "mixed",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0781,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.339,
+     "scores": {
+      "run": 7.095356528505292e-05,
+      "stand": 0.9679473037708263,
+      "walk": 0.03198174266388865
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2998,
+     "scores": {
+      "stand": 0.9987340569496155,
+      "walk": 0.0012488188222050667,
+      "run": 1.7194961401401088e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w055",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 82.973,
+   "t_end": 85.95,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0766,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3383,
+     "scores": {
+      "run": 7.139711461443167e-05,
+      "stand": 0.968111079216337,
+      "walk": 0.03181752366904863
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2901,
+     "scores": {
+      "stand": 0.9987360835075378,
+      "walk": 0.0012465415056794882,
+      "run": 1.7393223970429972e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w056",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 84.481,
+   "t_end": 87.458,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0771,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3379,
+     "scores": {
+      "run": 6.736285949092991e-05,
+      "stand": 0.9692675767192495,
+      "walk": 0.030665060421259546
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2859,
+     "scores": {
+      "stand": 0.9987972974777222,
+      "walk": 0.001186235575005412,
+      "run": 1.6396323189837858e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w057",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 85.99,
+   "t_end": 88.967,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0765,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3463,
+     "scores": {
+      "run": 6.870768524725974e-05,
+      "stand": 0.9683510909682925,
+      "walk": 0.031580201346460286
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.285,
+     "scores": {
+      "stand": 0.9987819790840149,
+      "walk": 0.0012016237014904618,
+      "run": 1.6451956980745308e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w058",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 87.499,
+   "t_end": 90.476,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0768,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3374,
+     "scores": {
+      "run": 6.935281803045866e-05,
+      "stand": 0.9681181324594729,
+      "walk": 0.03181251472249658
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.29,
+     "scores": {
+      "stand": 0.9987782835960388,
+      "walk": 0.001205179956741631,
+      "run": 1.6517516996827908e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w059",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 89.007,
+   "t_end": 91.984,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0758,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3432,
+     "scores": {
+      "run": 6.917653759970197e-05,
+      "stand": 0.9674751219810961,
+      "walk": 0.03245570148130422
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.2843,
+     "scores": {
+      "stand": 0.9987785220146179,
+      "walk": 0.001205292297527194,
+      "run": 1.6214393326663412e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w060",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 90.516,
+   "t_end": 93.493,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0765,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3455,
+     "scores": {
+      "run": 7.145860514438181e-05,
+      "stand": 0.9662835637621311,
+      "walk": 0.033644977632724594
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3053,
+     "scores": {
+      "stand": 0.9987515211105347,
+      "walk": 0.0012319480301812291,
+      "run": 1.6538257114007138e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w061",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 92.025,
+   "t_end": 95.002,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0776,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3555,
+     "scores": {
+      "run": 7.365048065410778e-05,
+      "stand": 0.9657109350778781,
+      "walk": 0.0342154144414678
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3791,
+     "scores": {
+      "stand": 0.998725950717926,
+      "walk": 0.0012570167891681194,
+      "run": 1.6992065866361372e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w062",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 93.533,
+   "t_end": 96.51,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.0772,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3491,
+     "scores": {
+      "run": 7.36719551812986e-05,
+      "stand": 0.9657745072358999,
+      "walk": 0.03415182080891883
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.348,
+     "scores": {
+      "stand": 0.9987300038337708,
+      "walk": 0.0012529800878837705,
+      "run": 1.7007374481181614e-05
+     }
+    }
+   ]
+  },
+  {
+   "window_id": "P01_mixed_01_w063",
+   "participant_id": "P01",
+   "session_id": "P01_mixed_01",
+   "t_start": 95.042,
+   "t_end": 98.019,
+   "true_label": "stand",
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "stand",
+     "model_version": "rules-lab2-v1 (вікно 3 с; rest:a_iqr=0.4353, rest:g_mean=0.2055, move:a_mean=5.1621, move:g_mean=2.0129)",
+     "processing_ms": 0.077,
+     "scores": null
+    },
+    {
+     "method": "ml",
+     "predicted_label": "stand",
+     "model_version": "lab3-logreg-C0.1",
+     "processing_ms": 0.3505,
+     "scores": {
+      "run": 7.300592850197795e-05,
+      "stand": 0.9653417657066891,
+      "walk": 0.03458522836480894
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "stand",
+     "model_version": "lab4-mlp-12-32-16-3-epoch50",
+     "processing_ms": 0.3236,
+     "scores": {
+      "stand": 0.9987359642982483,
+      "walk": 0.0012474035611376166,
+      "run": 1.6628080629743636e-05
+     }
+    }
+   ]
+  }
+ ],
+ "accepted_windows": 64,
+ "rejected_windows": 0,
+ "rejected_reasons": {
+  "неповний хвіст сесії (вимірювань)": 68
+ },
+ "warnings": []
+}
