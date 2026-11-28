@@ -1,0 +1,11 @@
+model,params,train_f1_macro,val_f1_macro,val_accuracy,pred_ms_per_window,note
+Baseline (Dummy),strategy=most_frequent,0.1719520789288231,0.16228070175438597,0.3217391304347826,0.00011999999633585307,
+Logistic Regression,C=0.1,1.0,1.0,1.0,0.002385217395266923,"n_iter=17, збіжність=так"
+Logistic Regression,C=1,1.0,1.0,1.0,0.00279434782936258,"n_iter=19, збіжність=так"
+Logistic Regression,C=10,1.0,1.0,1.0,0.002246086945018286,"n_iter=15, збіжність=так"
+k-NN,"k=3, weights=uniform",1.0,1.0,1.0,0.012434782610912605,
+k-NN,"k=5, weights=uniform",1.0,1.0,1.0,0.012959565213785265,
+k-NN,"k=9, weights=uniform",1.0,1.0,1.0,0.012514782603197407,
+Random Forest,"n_estimators=100, max_depth=5",1.0,1.0,1.0,0.055365217406727854,
+Random Forest,"n_estimators=100, max_depth=10",1.0,1.0,1.0,0.05469565218410698,
+Random Forest,"n_estimators=100, max_depth=None",1.0,1.0,1.0,0.054959130442433016,

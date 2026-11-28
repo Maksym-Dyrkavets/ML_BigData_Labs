@@ -1,0 +1,41 @@
+{
+  "model": "Logistic Regression",
+  "params": "C=0.1",
+  "feature_order": [
+    "ax_mean",
+    "ax_std",
+    "ax_rms",
+    "ay_mean",
+    "ay_std",
+    "ay_rms",
+    "az_mean",
+    "az_std",
+    "az_rms",
+    "a_mean",
+    "a_std",
+    "a_rms"
+  ],
+  "classes": [
+    "run",
+    "stand",
+    "walk"
+  ],
+  "window_s": 3.0,
+  "step_s": 1.5,
+  "window_samples": 149,
+  "step_samples": 75,
+  "std_ddof": 0,
+  "acceleration": "лінійне (без гравітації, Core Motion userAcceleration)",
+  "units": "ax, ay, az у м/с²; a = sqrt(ax²+ay²+az²)",
+  "cleaning": "сортування за timestamp; вікна лише всередині однієї сесії (participant_id + session_id); розриви > 3 медіанних періоди розділяють сесію; змішані вікна відкидаються",
+  "split_file": "data/split.csv",
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "trained_on": "train (групи 1–3)"
+}
